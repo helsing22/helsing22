@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="48" viewBox="0 0 760 48" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="fadeL" x1="34" y1="24" x2="336" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05d9e8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05d9e8" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="424" y1="24" x2="726" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#05d9e8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#05d9e8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <line x1="34" y1="24" x2="336" y2="24" stroke="url(#fadeL)" stroke-width="1.6"/>
+  <line x1="424" y1="24" x2="726" y2="24" stroke="url(#fadeR)" stroke-width="1.6"/>
+  <g filter="url(#glow)">
+    <path d="M368 9 H392 L380 23 Z" fill="none" stroke="#05d9e8" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M380 25 L392 39 H368 Z" fill="none" stroke="#05d9e8" stroke-width="1.7" stroke-linejoin="round"/>
+    <path d="M373 13 H387 L380 21 Z" fill="#ffd319"/>
+    <line x1="380" y1="25" x2="380" y2="35" stroke="#ffd319" stroke-width="1.2"/>
+    <path d="M374 37 H386 L380 29 Z" fill="#ffd319"/>
+  </g>
+  <path d="M22 24 l7 -6 7 6 -7 6 Z" fill="#ff2a6d"/>
+  <path d="M724 24 l7 -6 7 6 -7 6 Z" fill="#ff2a6d"/>
+</svg>

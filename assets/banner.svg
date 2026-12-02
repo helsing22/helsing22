@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280" role="img" aria-label="Helsing22 - Game Developer, Chronomancer of Code">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d0221"/>
+      <stop offset="0.65" stop-color="#1a0b2e"/>
+      <stop offset="1" stop-color="#2d0b4a"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2a6d"/>
+      <stop offset="1" stop-color="#bd00ff"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#05d9e8"/>
+      <stop offset="1" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <linearGradient id="sandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd319"/>
+      <stop offset="1" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <radialGradient id="hourGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bd00ff" stop-opacity="0.30"/>
+      <stop offset="0.7" stop-color="#bd00ff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#bd00ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowPink" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSoft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="horizonClip">
+      <rect x="0" y="0" width="920" height="226"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="920" height="280" fill="url(#bgGrad)"/>
+
+  <!-- Stars -->
+  <g fill="#ffffff">
+    <circle cx="52" cy="38" r="1.3" opacity="0.55"/>
+    <circle cx="118" cy="66" r="1" opacity="0.35"/>
+    <circle cx="176" cy="30" r="1.5" opacity="0.6"/>
+    <circle cx="248" cy="52" r="1" opacity="0.4"/>
+    <circle cx="312" cy="24" r="1.2" opacity="0.5"/>
+    <circle cx="388" cy="60" r="1" opacity="0.3"/>
+    <circle cx="452" cy="36" r="1.4" opacity="0.55"/>
+    <circle cx="522" cy="70" r="1" opacity="0.35"/>
+    <circle cx="566" cy="28" r="1.2" opacity="0.5"/>
+    <circle cx="86" cy="96" r="1" opacity="0.3"/>
+    <circle cx="206" cy="110" r="1.2" opacity="0.4"/>
+    <circle cx="340" cy="94" r="1" opacity="0.3"/>
+    <circle cx="478" cy="104" r="1.1" opacity="0.35"/>
+    <circle cx="598" cy="96" r="1" opacity="0.3"/>
+    <circle cx="866" cy="112" r="1.2" opacity="0.45"/>
+    <circle cx="612" cy="52" r="1.3" opacity="0.5"/>
+    <circle cx="660" cy="96" r="1" opacity="0.35"/>
+    <circle cx="548" cy="150" r="1.2" opacity="0.45"/>
+    <circle cx="452" cy="178" r="1.1" opacity="0.35"/>
+    <circle cx="306" cy="150" r="1" opacity="0.3"/>
+    <circle cx="872" cy="156" r="1" opacity="0.35"/>
+    <circle cx="66" cy="150" r="1" opacity="0.25"/>
+    <circle cx="160" cy="168" r="1.1" opacity="0.3"/>
+    <circle cx="500" cy="150" r="1" opacity="0.25"/>
+  </g>
+
+  <!-- Small wandering portals (Eliatrope traces) -->
+  <g stroke="#05d9e8" fill="none" opacity="0.55">
+    <circle cx="566" cy="96" r="13" stroke-width="1.1" stroke-dasharray="3 4"/>
+    <circle cx="598" cy="184" r="7" stroke-width="1" stroke-dasharray="2 3" opacity="0.7"/>
+    <circle cx="618" cy="62" r="5" stroke-width="1" stroke-dasharray="2 3" opacity="0.6"/>
+  </g>
+  <circle cx="566" cy="96" r="3" fill="#bd00ff" opacity="0.5"/>
+  <circle cx="598" cy="184" r="2" fill="#ff2a6d" opacity="0.5"/>
+
+  <!-- Synthwave sun (striped, clipped to horizon) -->
+  <g clip-path="url(#horizonClip)">
+    <circle cx="730" cy="226" r="90" fill="url(#sunGrad)" filter="url(#glowPink)"/>
+    <rect x="635" y="182" width="190" height="5" fill="url(#bgGrad)"/>
+    <rect x="635" y="196" width="190" height="7" fill="url(#bgGrad)"/>
+    <rect x="635" y="211" width="190" height="9" fill="url(#bgGrad)"/>
+  </g>
+
+  <!-- Perspective grid -->
+  <g stroke="#ff2a6d" stroke-width="1.5" opacity="0.45">
+    <line x1="0" y1="238" x2="920" y2="238"/>
+    <line x1="0" y1="254" x2="920" y2="254"/>
+    <line x1="0" y1="272" x2="920" y2="272"/>
+  </g>
+  <g stroke="#ff2a6d" stroke-width="1.5" opacity="0.36">
+    <line x1="730" y1="226" x2="-260" y2="280"/>
+    <line x1="730" y1="226" x2="-60" y2="280"/>
+    <line x1="730" y1="226" x2="140" y2="280"/>
+    <line x1="730" y1="226" x2="340" y2="280"/>
+    <line x1="730" y1="226" x2="540" y2="280"/>
+    <line x1="730" y1="226" x2="740" y2="280"/>
+    <line x1="730" y1="226" x2="940" y2="280"/>
+    <line x1="730" y1="226" x2="1140" y2="280"/>
+    <line x1="730" y1="226" x2="1340" y2="280"/>
+  </g>
+  <!-- Horizon -->
+  <line x1="0" y1="226" x2="920" y2="226" stroke="#05d9e8" stroke-width="2" opacity="0.9" filter="url(#glowSoft)"/>
+
+  <!-- Clock-portal rings -->
+  <circle cx="730" cy="146" r="112" fill="url(#hourGlow)"/>
+  <circle cx="730" cy="146" r="96" fill="none" stroke="#05d9e8" stroke-width="0.9" stroke-dasharray="2 10" opacity="0.7"/>
+  <circle cx="730" cy="146" r="88" fill="none" stroke="#bd00ff" stroke-width="1.6" stroke-dasharray="10 6" opacity="0.85" filter="url(#glowSoft)"/>
+  <!-- Cardinal diamonds -->
+  <g fill="#ffd319" filter="url(#glowSoft)">
+    <path d="M730 48 l7 6 -7 6 -7 -6 Z"/>
+    <path d="M626 146 l6 -7 6 7 -6 7 Z"/>
+    <path d="M828 146 l6 -7 6 7 -6 7 Z"/>
+  </g>
+
+  <!-- Hourglass (Nox artifact) -->
+  <g filter="url(#glowSoft)">
+    <rect x="688" y="68" width="84" height="7" rx="3" fill="#05d9e8"/>
+    <rect x="688" y="215" width="84" height="7" rx="3" fill="#05d9e8"/>
+    <line x1="694" y1="75" x2="694" y2="215" stroke="#05d9e8" stroke-width="3" opacity="0.9"/>
+    <line x1="766" y1="75" x2="766" y2="215" stroke="#05d9e8" stroke-width="3" opacity="0.9"/>
+    <path d="M706 78 H754 L734 140 Z" fill="#05d9e8" fill-opacity="0.07" stroke="#05d9e8" stroke-width="1.6"/>
+    <path d="M734 152 L756 214 H712 Z" fill="#05d9e8" fill-opacity="0.07" stroke="#05d9e8" stroke-width="1.6"/>
+    <path d="M719 100 H744 L734 134 Z" fill="url(#sandGrad)" opacity="0.95"/>
+    <line x1="734" y1="144" x2="734" y2="200" stroke="#ffd319" stroke-width="2"/>
+    <circle cx="734" cy="172" r="1.6" fill="#ffd319"/>
+    <circle cx="734" cy="190" r="1.3" fill="#ffd319"/>
+    <path d="M720 214 L748 214 L734 184 Z" fill="url(#sandGrad)"/>
+  </g>
+
+  <!-- Title block -->
+  <text x="74" y="76" font-family="'Courier New', monospace" font-size="13" letter-spacing="3" fill="#ff6ac4" opacity="0.9">&lt;chrono.craft /&gt;</text>
+  <text x="72" y="138" font-family="'Arial Black', Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="7" fill="url(#titleGrad)" filter="url(#glowSoft)">HELSING22</text>
+  <text x="76" y="174" font-family="'Courier New', monospace" font-size="15" letter-spacing="4" fill="#05d9e8" filter="url(#glowSoft)">GAME DEVELOPER · CHRONOMANCER OF CODE</text>
+  <text x="76" y="202" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" fill="#ff6ac4" opacity="0.95">// bending time to ship worlds since 2023</text>
+
+  <!-- Frame -->
+  <rect x="6" y="6" width="908" height="268" rx="14" fill="none" stroke="#bd00ff" stroke-width="2" opacity="0.6"/>
+  <rect x="12" y="12" width="896" height="256" rx="10" fill="none" stroke="#05d9e8" stroke-width="0.6" opacity="0.35"/>
+</svg>
